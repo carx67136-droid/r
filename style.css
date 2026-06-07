@@ -1,0 +1,252 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f3f7ff;
+padding-bottom:100px;
+}
+
+.header{
+background:linear-gradient(135deg,#00a6ff,#0066ff);
+padding:20px;
+border-radius:0 0 35px 35px;
+color:white;
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.top h2{
+font-size:28px;
+}
+
+.top p{
+font-size:14px;
+opacity:.9;
+}
+
+.top i{
+font-size:22px;
+}
+
+.saldo-card{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+padding:20px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,.2);
+}
+
+.saldo-card p{
+font-size:14px;
+}
+
+.saldo-card h1{
+margin-top:10px;
+font-size:35px;
+}
+
+.aksi{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+margin-top:25px;
+gap:10px;
+}
+
+.aksi div{
+text-align:center;
+}
+
+.aksi i{
+width:55px;
+height:55px;
+line-height:55px;
+background:white;
+color:#008cff;
+border-radius:50%;
+font-size:20px;
+margin-bottom:8px;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.aksi span{
+font-size:13px;
+}
+
+.menu{
+margin:20px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+.item{
+background:white;
+padding:15px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.item:hover{
+transform:translateY(-8px);
+}
+
+.item i{
+font-size:25px;
+color:#008cff;
+margin-bottom:10px;
+}
+
+.item p{
+font-size:13px;
+}
+
+.promo{
+display:flex;
+gap:15px;
+overflow:auto;
+padding:0 20px;
+}
+
+.promo::-webkit-scrollbar{
+display:none;
+}
+
+.banner{
+min-width:300px;
+height:130px;
+border-radius:25px;
+background:linear-gradient(135deg,#00b4ff,#0066ff);
+color:white;
+font-size:24px;
+font-weight:600;
+display:flex;
+justify-content:center;
+align-items:center;
+box-shadow:0 10px 30px rgba(0,114,255,.3);
+}
+
+.member{
+margin:20px;
+padding:25px;
+background:linear-gradient(135deg,#232526,#414345);
+border-radius:25px;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.member p{
+font-size:14px;
+color:#ccc;
+}
+
+.member i{
+font-size:40px;
+color:gold;
+}
+
+.riwayat{
+padding:20px;
+}
+
+.riwayat h3{
+margin-bottom:15px;
+}
+
+.trx{
+background:white;
+padding:18px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.trx p{
+font-size:12px;
+color:gray;
+}
+
+.plus{
+color:#00b347;
+font-weight:600;
+}
+
+.minus{
+color:red;
+font-weight:600;
+}
+
+.navbar{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+background:white;
+padding:15px;
+display:flex;
+justify-content:space-around;
+align-items:center;
+box-shadow:0 -5px 20px rgba(0,0,0,.1);
+}
+
+.navbar i{
+font-size:23px;
+color:#999;
+}
+
+.active{
+color:#008cff !important;
+}
+
+.scan{
+width:70px;
+height:70px;
+background:linear-gradient(135deg,#00a6ff,#0066ff);
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+margin-top:-40px;
+box-shadow:0 10px 25px rgba(0,114,255,.4);
+}
+
+.scan i{
+color:white !important;
+font-size:28px;
+}
+
+@keyframes muncul{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.saldo-card,
+.item,
+.banner,
+.member,
+.trx{
+animation:muncul .8s ease;
+}
